@@ -22,7 +22,7 @@
           $1,200,000
         </p>
         <p class="mt-1 text-sm text-neutral-600">
-          3 Beds · 2.5 Baths · 2,300 Sq Ft
+          3 Beds · 2.5 Baths · 2,400 Sq Ft
         </p>
       </div>
     </div>
