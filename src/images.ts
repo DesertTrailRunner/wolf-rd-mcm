@@ -1,12 +1,5 @@
 export const listingPhotos = [
   {
-    src: 'images/front-at-dusk.webp',
-    width: 4032,
-    height: 3024,
-    title: 'Front of home',
-    caption: 'Caption...',
-  },
-  {
     src: 'images/front-from-street.webp',
     width: 8064,
     height: 6048,
@@ -67,13 +60,6 @@ export const listingPhotos = [
     width: 5712,
     height: 4284,
     title: 'Garage',
-    caption: 'Caption...',
-  },
-  {
-    src: 'images/front-night1.webp',
-    width: 4032,
-    height: 3024,
-    title: 'Front of home at night',
     caption: 'Caption...',
   },
   {
