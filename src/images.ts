@@ -1,3 +1,212 @@
+export const galleryCategories = {
+  "Exterior": [
+    {
+      src: 'images/front-from-street.webp',
+      width: 8064,
+      height: 6048,
+      title: 'Front of home from the street',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/front-from-above.webp',
+      width: 4032,
+      height: 3024,
+      title: 'Front of home from above',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/west-side-angle.webp',
+      width: 3024,
+      height: 4032,
+      title: '',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/west-side-angle2.webp',
+      width: 5712,
+      height: 4284,
+      title: 'West side angle',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/west-side-angle3.webp',
+      width: 3024,
+      height: 4032,
+      title: 'West side angle',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/garage.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Garage',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/front-door1.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Front door',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/garage2.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Garage',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/garage3.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Garage',
+      caption: 'Caption...',
+    }
+  ],
+  "Kitchen": [
+    {
+      src: 'images/kitchen1.webp',
+      width: 8064,
+      height: 6048,
+      title: 'Kitchen view 1',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/kitchen2.webp',
+      width: 8064,
+      height: 6048,
+      title: 'Kitchen view 2',
+      caption: 'Caption...',
+    }
+  ],
+  "Night exterior": [
+    {
+      src: 'images/front-area-night.webp',
+      width: 4032,
+      height: 3024,
+      title: 'Front area at night',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/front-area-night2.webp',
+      width: 3024,
+      height: 4032,
+      title: 'Front area at night',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/front-night2.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Front of home at night',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/garage-night.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Garage at night',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/bed-garage-night.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Bedroom above garage at night',
+      caption: 'Caption...',
+    }
+  ],
+  "Balcony/Terrace": [
+    {
+      src: 'images/balcony-west.webp',
+      width: 4032,
+      height: 3024,
+      title: 'West balcony',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/balcony.webp',
+      width: 5712,
+      height: 3213,
+      title: 'Balcony',
+      caption: 'Caption...',
+    },
+
+    {
+      src: 'images/terrace-balcony.webp',
+      width: 4032,
+      height: 3024,
+      title: 'Terrace balcony',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/terrace-porch.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Terrace and porch',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/terrace3.webp',
+      width: 5712,
+      height: 3213,
+      title: 'Terrace',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/rear1.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Rear of home',
+      caption: 'Caption...',
+    }
+  ],
+  "Woods": [
+    {
+      src: 'images/shed.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Shed',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/shed1.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Shed',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/rear-from-woods.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Rear of home from the woods',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/creek1.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Porter Creek',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/creek2.webp',
+      width: 4284,
+      height: 5712,
+      title: 'Porter Creek',
+      caption: 'Caption...',
+    },
+    {
+      src: 'images/woods1.webp',
+      width: 5712,
+      height: 4284,
+      title: 'Woods at rear of property',
+      caption: 'Caption...',
+    }
+  ]
+}
 export const listingPhotos = [
   {
     src: 'images/front-from-street.webp',
@@ -181,5 +390,5 @@ export const listingPhotos = [
     height: 4284,
     title: 'Woods at rear of property',
     caption: 'Caption...',
-  },
+  }
 ]

@@ -7,12 +7,28 @@ import { getAnalytics } from "firebase/analytics";
 import { createApp } from 'vue'
 import { createRouter, createWebHistory } from 'vue-router'
 import App from './App.vue'
+import GalleryRoute from './components/GalleryRoute.vue'
+import { galleryCategories } from './images'
 
 import './styles.css'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  routes: [],
+  routes: [
+    {
+      path: '/',
+      redirect: {
+        name: 'area',
+        params: { name: Object.keys(galleryCategories)[0] },
+      },
+    },
+    {
+      path: '/area/:name',
+      name: 'area',
+      component: GalleryRoute,
+      props: true,
+    },
+  ],
 })
 
 // Your web app's Firebase configuration
