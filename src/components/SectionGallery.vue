@@ -10,7 +10,7 @@ const categoryNames = Object.keys(galleryCategories)
     <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
       <li v-for="categoryName in categoryNames" :key="categoryName">
         <RouterLink
-          :to="{ name: 'area', params: { name: categoryName } }"
+          :to="{ name: 'area', params: { area: categoryName } }"
           class="flex min-h-11 items-center justify-center rounded-lg border border-neutral-300
                  bg-white px-4 py-3 text-center font-medium text-neutral-800
                  transition hover:border-neutral-900 hover:bg-neutral-50

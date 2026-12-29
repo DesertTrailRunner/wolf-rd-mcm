@@ -16,17 +16,10 @@ const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
     {
-      path: '/',
-      redirect: {
-        name: 'area',
-        params: { name: Object.keys(galleryCategories)[0] },
-      },
-    },
-    {
-      path: '/area/:name',
+      path: '/area/:area',
       name: 'area',
       component: GalleryRoute,
-      props: true,
+      props: true
     },
   ],
 })
